@@ -1,0 +1,113 @@
+{
+  "watch_folder": "destination",
+  "batch_codes": {
+    "AJ1": "AJ1_CODE",
+    "AJ2": "AJ2_CODE",
+    "AJ3": "AJ3_CODE",
+    "AJ4": "AJ4_CODE",
+    "AJ5": "AJ5_CODE",
+    "LJ1": "LJ1_CODE",
+    "LJ2": "LJ2_CODE",
+    "LJ3": "LJ3_CODE",
+    "LJ4": "LJ4_CODE",
+    "LJ5": "LJ5_CODE",
+    "AN1": "AN1_CODE",
+    "AN2": "AN2_CODE",
+    "AN3": "AN3_CODE",
+    "AN4": "AN4_CODE",
+    "AN5": "AN5_CODE",
+    "LN1": "LN1_CODE",
+    "LN2": "LN2_CODE",
+    "LN3": "LN3_CODE",
+    "LN4": "LN4_CODE",
+    "LN5": "LN5_CODE"
+  },
+  "subjects": [
+    "Maths",
+    "Physics",
+    "Chemistry",
+    "English",
+    "Sanskrit",
+    "Botany",
+    "Zoology",
+    "Biology"
+  ],
+  "courses": [
+    "JEE",
+    "NEET"
+  ],
+  "course_rules": {
+    "JEE": {
+      "11": {
+        "batches": [
+          "AJ1",
+          "AJ2",
+          "AJ3",
+          "AJ4",
+          "AJ5"
+        ],
+        "subjects": [
+          "Maths",
+          "Physics",
+          "Chemistry"
+        ]
+      },
+      "12": {
+        "batches": [
+          "LJ1",
+          "LJ2",
+          "LJ3",
+          "LJ4",
+          "LJ5"
+        ],
+        "subjects": [
+          "Maths",
+          "Physics",
+          "Chemistry"
+        ]
+      }
+    },
+    "NEET": {
+      "11": {
+        "batches": [
+          "AN1",
+          "AN2",
+          "AN3",
+          "AN4",
+          "AN5"
+        ],
+        "subjects": [
+          "Physics",
+          "Chemistry",
+          "Botany",
+          "Zoology",
+          "Biology"
+        ]
+      },
+      "12": {
+        "batches": [
+          "LN1",
+          "LN2",
+          "LN3",
+          "LN4",
+          "LN5"
+        ],
+        "subjects": [
+          "Physics",
+          "Chemistry",
+          "Botany",
+          "Zoology",
+          "Biology"
+        ]
+      }
+    }
+  },
+  "drive_root_folder_id": "1ZApXDSBb9maMw4Ik1etpgrDInZNdG-LB",
+  "auto_open_overlay": true,
+  "last_selection": {
+    "course": "NEET",
+    "grade": "12",
+    "batch": "LN3",
+    "subject": "Biology"
+  }
+}
