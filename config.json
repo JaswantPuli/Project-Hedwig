@@ -1,7 +1,7 @@
 {
   "watch_folder": "destination",
   "batch_codes": {
-    "AJ1": "AJ1_CODE",
+    "AJ1": "AJ1_OP",
     "AJ2": "AJ2_CODE",
     "AJ3": "AJ3_CODE",
     "AJ4": "AJ4_CODE",
@@ -105,9 +105,9 @@
   "drive_root_folder_id": "1ZApXDSBb9maMw4Ik1etpgrDInZNdG-LB",
   "auto_open_overlay": true,
   "last_selection": {
-    "course": "NEET",
-    "grade": "12",
-    "batch": "LN3",
-    "subject": "Biology"
+    "course": "JEE",
+    "grade": "11",
+    "batch": "AJ1",
+    "subject": "Chemistry"
   }
 }
